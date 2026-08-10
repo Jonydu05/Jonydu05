@@ -49,13 +49,4 @@ Curto entender a causa raiz dos problemas antes de sair aplicando soluções —
 
 ---
 
-### 📊 Estatísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jonydu05&show_icons=true&theme=default" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonydu05&layout=compact" height="165"/>
-</p>
-
----
-
 <p align="center"><i>São Paulo, Brasil 🇧🇷</i></p>
