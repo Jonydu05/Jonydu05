@@ -14,7 +14,7 @@
 
 ### 🎯 Sobre mim
 
-Sou desenvolvedor frontend com quase 3 anos de experiência atuando como único dev frontend de uma empresa, trabalhando principalmente com **Angular** (de versões antigas até as mais recentes), **Angular Material**, **TypeScript** e integração de APIs REST. Também sou cadet na **42 São Paulo**, onde encaro a fundo o currículo em C sob as restrições da Norme.
+Front-end há +3 anos, levando telas do design no Figma até o código em produção — sozinho, incluindo migrar um sistema do Angular 6 até o 20. Hoje sou cadet na **42 São Paulo**, trocando JS por C e debugando segfault em vez de bug de renderização.
 
 Curto entender a causa raiz dos problemas antes de sair aplicando soluções — seja debugando um `ExpressionChangedAfterItHasBeenCheckedError` no Angular, seja caçando um buffer over-read em C.
 
@@ -46,6 +46,15 @@ Curto entender a causa raiz dos problemas antes de sair aplicando soluções —
 
 - **[libft](https://github.com/Jonydu05/libft)** — reimplementação de funções da libc em C, feita sob as restrições da Norme da 42.
 - **[finpay-lp](https://github.com/Jonydu05/finpay-lp)** — landing page fintech em TypeScript, a partir de um design do Dribbble.
+
+---
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Jonydu05&show_icons=true&theme=default" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonydu05&layout=compact" height="165"/>
+</p>
 
 ---
 
